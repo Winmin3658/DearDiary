@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@300;400;700&display=swap');
+
+.add-container-products {
+    padding: 20px;
+    max-width: 600px;
+    margin: 40px auto;
+    /* Added top margin */
+    border-radius: 8px;
+    background-color: #fff;
+    /* White background */
+    background-image:
+        linear-gradient(rgba(255, 0, 0, 0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 0, 0, 0.1) 1px, transparent 1px);
+    background-size: 20px 20px;
+    /* Size of each grid cell */
+    font-family: 'Gaegu', cursive;
+}
+
+.form-group-custom-products {
+    margin-bottom: 15px;
+}
+
+.form-label-custom-products {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-control-custom-products {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.form-control-custom-products:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+textarea.form-control-custom-products {
+    resize: vertical;
+}
+
+.button-group-custom-products {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn-primary-custom-products {
+    padding: 12px 25px;
+    background-color: #ffb6c1; /* Light Pink */
+    color: white;
+    border: none;
+    border-radius: 25px; /* More rounded */
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    font-family: 'Gaegu', cursive;
+}
+
+.btn-primary-custom-products:hover {
+    background-color: #ff8c9a; /* Slightly darker pink on hover */
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+}

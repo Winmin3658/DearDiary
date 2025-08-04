@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@300;400;700&display=swap');
+
+.list-container-diary {
+    padding: 20px;
+    margin: 0 auto;
+    background-color: #fffbe6; /* Post-it yellow */
+    background-image:
+        linear-gradient(rgba(255, 165, 0, 0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 165, 0, 0.1) 1px, transparent 1px);
+    background-size: 20px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: 'Gaegu', cursive;
+    /* Cute font */
+}
+
+.diary-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+    /* Spacing between rows */
+    margin-bottom: 20px;
+}
+
+.diary-table th,
+.diary-table td {
+    border: none;
+    padding: 15px;
+    text-align: left;
+}
+
+.diary-table th {
+    background-color: #fffbe6;
+    font-weight: bold;
+    text-align: center;
+    font-size: 1.2em;
+    color: #333;
+    border-bottom: 2px solid rgba(255, 165, 0, 0.3); /* Light orange underline for headers */
+    padding-bottom: 10px;
+}
+
+.diary-table tbody tr {
+    background-color: #ffffff;
+    border-radius: 15px; /* More rounded corners for rows */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+    margin-bottom: 15px; /* Increased spacing between rows */
+    border: 1px solid rgba(255, 165, 0, 0.1); /* Subtle border for rows */
+}
+
+.diary-table tbody tr:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.diary-table td.text-center {
+    text-align: center;
+}
+
+.title-column {
+    width: 400px;
+}
+
+.custom-checkbox {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #ffb6c1; /* Light pink border */
+    border-radius: 5px; /* Slightly rounded square */
+    background-color: #fff;
+    cursor: pointer;
+    position: relative;
+    outline: none;
+}
+
+.custom-checkbox:checked {
+    background-color: #ffb6c1; /* Light pink when checked */
+    border-color: #ffb6c1;
+}
+
+.custom-checkbox:checked::after {
+    content: '\2713'; /* Checkmark character */
+    font-size: 14px;
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}

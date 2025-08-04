@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@300;400;700&display=swap');
+
+.read-container {
+    padding: 20px;
+    background-color: #fff;
+    background-image:
+        linear-gradient(rgba(255, 0, 0, 0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 0, 0, 0.1) 1px, transparent 1px);
+    background-size: 20px 20px;
+    max-width: 800px;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: relative;
+    font-family: 'Gaegu', cursive;
+    padding-top: 60px;
+}
+
+.pno-display {
+    position: absolute;
+    top: 20px;
+    right: 0;
+    transform: translateX(100%);
+    background-color: #FFFFF0;
+    /* Ivory */
+    color: #333;
+    /* Dark text */
+    padding: 10px 5px;
+    border-top: 1px solid rgb(210, 210, 210);
+    border-right: 5px solid red;
+    border-bottom: 1px solid rgb(210, 210, 210);
+    border-left: 1px solid #FFFFF0;
+    /* Ivory left border */
+    border-radius: 0 5px 5px 0;
+    /* Tab-like corners on the right */
+    font-size: 1em;
+    font-weight: bold;
+}
+
+.form-group-custom-product {
+    margin-bottom: 15px;
+    width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-label-custom {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+    font-family: 'Gaegu', cursive;
+}
+
+.form-control-custom {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-bottom: 2px dashed rgba(255, 192, 203, 0.7); /* Light pink dashed underline */
+    background-color: transparent;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-family: 'Gaegu', cursive;
+}
+
+.form-control-custom:focus {
+    border-color: rgba(255, 192, 203, 1); /* Darker pink on focus */
+    outline: none;
+    box-shadow: none;
+}

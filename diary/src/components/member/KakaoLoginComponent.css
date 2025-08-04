@@ -1,0 +1,36 @@
+.kakao-login-container {
+    display: grid;
+    gap: 1rem;
+    /* Equivalent to Bootstrap's gap-2 */
+    margin-top: 1rem;
+    /* Equivalent to Bootstrap's mt-3 */
+}
+
+.kakao-login-button {
+    width: 100%;
+    padding: 0.75rem 1.25rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    border-radius: 0.25rem;
+    color: white;
+    /* text-dark */
+    background-color: #ffc107;
+    /* warning color */
+    border-color: #ffc107;
+    cursor: pointer;
+    transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out;
+    box-shadow: none;
+    /* Remove box shadow */
+}
+
+.kakao-login-button:hover {
+    background-color: #e0a800;
+    border-color: #d39e00;
+}
+
+.kakao-login-link {
+    text-decoration: none;
+    /* text-decoration-none */
+    color: inherit;
+    /* Inherit color from button */
+}

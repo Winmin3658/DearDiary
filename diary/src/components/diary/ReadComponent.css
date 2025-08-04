@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@300;400;700&display=swap');
+
+.read-container-diary {
+    padding: 20px;
+    max-width: 600px;
+    margin: 40px auto;
+    background-color: #fffbe6;
+    /* Post-it yellow */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: 'Gaegu', cursive;
+    /* Cute font */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.read-title {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.form-group-custom {
+    margin-bottom: 15px;
+    width: 100%;
+    max-width: 600px;
+}
+
+.form-group-custom-read input,
+.form-group-custom-read textarea {
+    width: 400px;
+    background-color: #fff;
+}
+
+.form-label-custom {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+    font-size: 1.2em;
+}
+
+.form-control-custom {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 16px;
+    background-color: #fff;
+    font-family: 'Gaegu', cursive;
+    margin-bottom: 15px;
+}
+
+textarea.form-control-custom {
+    resize: vertical;
+}
+
+.button-group-custom {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.btn-primary-custom,
+.btn-secondary-custom {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    height: 40px;
+    /* Explicitly set height */
+    font-family: 'Gaegu', cursive;
+}
+
+.btn-primary-custom {
+    background-color: #f5d742;
+    color: #333;
+}
+
+.btn-primary-custom:hover {
+    background-color: #e4c63a;
+}
+
+.btn-secondary-custom {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn-secondary-custom:hover {
+    background-color: #5a6268;
+}

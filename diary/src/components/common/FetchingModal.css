@@ -1,0 +1,48 @@
+.fetching-modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1050;
+}
+
+.fetching-modal-dialog {
+    background-color: #fff;
+    border-radius: 0.3rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    max-width: 300px;
+    pointer-events: auto;
+    background-clip: padding-box;
+    outline: 0;
+}
+
+.fetching-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid #dee2e6;
+    border-top-left-radius: calc(0.3rem - 1px);
+    border-top-right-radius: calc(0.3rem - 1px);
+}
+
+.fetching-modal-title {
+    margin-bottom: 0;
+    line-height: 1.5;
+    font-size: 1.25rem;
+}
+
+.fetching-modal-body {
+    position: relative;
+    flex: 1 1 auto;
+    padding: 1rem;
+    text-align: center;
+}

@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@300;400;700&display=swap');
+
+.add-container-diary {
+    padding: 20px;
+    max-width: 400px;
+    margin: 40px auto;
+    background-color: #fffbe6; /* Post-it yellow */
+    background-image:
+        linear-gradient(rgba(255, 165, 0, 0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 165, 0, 0.1) 1px, transparent 1px);
+    background-size: 20px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: 'Gaegu', cursive;
+    /* Cute font */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.add-title-diary {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.form-group-custom-diary {
+    margin-bottom: 15px;
+}
+
+.form-label-custom-diary {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+    font-size: 1.2em;
+}
+
+.form-control-custom-diary {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-bottom: 2px dashed rgba(255, 165, 0, 0.5); /* Light orange dashed underline */
+    background-color: transparent;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-family: 'Gaegu', cursive;
+    margin-bottom: 5px;
+}
+
+.form-control-custom-diary:focus {
+    border-color: rgba(255, 165, 0, 0.8);
+    outline: none;
+    box-shadow: none;
+}
+
+.last-group {
+    margin-bottom: 25px;
+    /* More space for the last form group */
+}
+
+.button-group-custom-diary {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn-primary-custom-diary {
+    padding: 12px 25px;
+    background-color: #ffecb3; /* Light orange/yellow */
+    color: #333; /* Dark text */
+    border: none;
+    border-radius: 25px; /* More rounded */
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    font-family: 'Gaegu', cursive;
+}
+
+.btn-primary-custom-diary:hover {
+    background-color: #ffe082; /* Slightly darker on hover */
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+}
+
+.form-group-custom-diary input {
+    width: 300px;
+}
